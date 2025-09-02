@@ -1,0 +1,24 @@
+/* css/utilities/responsive.css */
+@media (min-width: 576px) {
+    .grid-sm-cols-2 { grid-template-columns: repeat(2, 1fr); }
+  }
+  
+  @media (min-width: 768px) {
+    .grid-md-cols-3 { grid-template-columns: repeat(3, 1fr); }
+    
+    .top-bar {
+      height: auto;
+      padding: 15px 0;
+    }
+  }
+  
+  @media (min-width: 992px) {
+    .grid-lg-cols-4 { grid-template-columns: repeat(4, 1fr); }
+  }
+  
+  @media (min-width: 1200px) {
+    .container {
+      padding: 0;
+    }
+  }
+  

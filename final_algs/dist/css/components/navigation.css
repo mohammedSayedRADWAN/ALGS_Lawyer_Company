@@ -1,0 +1,24 @@
+/* css/components/navigation.css */
+.nav-bar {
+    background: var(--dark);
+    padding: 15px 0;
+  }
+  
+  .navbar-brand {
+    color: var(--white) !important;
+    font-weight: bold;
+  }
+  
+  .nav-item {
+    margin: 0 10px;
+  }
+  
+  .nav-link {
+    color: var(--white) !important;
+    text-decoration: none;
+  }
+  
+  .nav-link:hover {
+    color: var(--secondary) !important;
+  }
+  

@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التعديلات الدستورية وأثرها على القضايا الجنائية | المدونة القانونية</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" as="style">
+    <link rel="preload" href="../css/main.css" as="style">
+    
+    <!-- Inline critical CSS -->
+    <style>
+        :root {
+            --color-primary: #0f172a;
+            --color-secondary: #1e293b;
+            --color-accent: #f59e0b;
+            --color-text: #334155;
+            --color-light: #f8fafc;
+            --color-border: #e2e8f0;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        /* Base typography */
+        body {
+            font-family: 'Tajawal', system-ui, sans-serif;
+            line-height: 1.6;
+            color: var(--color-text);
+            background: #f1f5f9;
+        }
+        
+        h1 { font-size: 2.5rem; line-height: 1.2; }
+        h2 { font-size: 2rem; line-height: 1.3; }
+        h3 { font-size: 1.5rem; }
+        
+        /* Layout skeleton to prevent CLS */
+      
+        /* ==========================================================================
+   COMPONENT STYLES
+   ========================================================================== */
+
+/* Header Component */
+.c-header {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.c-header__content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.c-header__title {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.c-header__subtitle {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.c-header__pattern {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="none" stroke="%23f59e0b" stroke-width="0.5" opacity="0.1"/></svg>');
+    opacity: 0.3;
+}
+
+/* Navigation Component */
+.c-nav {
+    background-color: var(--color-primary);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.c-nav__list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+    padding: 0 2rem;
+    margin: 0;
+}
+
+.c-nav__link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+
+.c-nav__link:hover,
+.c-nav__link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-accent);
+}
+
+/* Main Layout */
+.l-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.l-article {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+@media (max-width: 992px) {
+    .l-article {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Article Component */
+.c-article {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-md);
+}
+
+.c-article__header {
+    margin-bottom: 2rem;
+}
+
+.c-article__meta {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-accent);
+    font-size: 0.9rem;
+    align-items: center;
+}
+
+.c-article__date {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.c-article__tag {
+    background: rgba(245, 158, 11, 0.1);
+    padding: 0.3rem 1rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+.c-article__title {
+    font-size: 2.2rem;
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+}
+
+.c-article__image {
+    height: 400px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    margin-bottom: 2rem;
+}
+
+.c-article__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.c-article__intro {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--color-secondary);
+    margin-bottom: 2rem;
+}
+
+.c-article__body {
+    line-height: 1.8;
+}
+
+.c-article__body p {
+    margin-bottom: 1.5rem;
+}
+
+.c-article__body h2 {
+    color: var(--color-primary);
+    margin: 2.5rem 0 1.5rem;
+    font-size: 1.8rem;
+}
+
+.c-article__body h3 {
+    color: var(--color-secondary);
+    margin: 2rem 0 1rem;
+    font-size: 1.4rem;
+}
+
+.c-article__body ul,
+.c-article__body ol {
+    margin: 1.5rem 0;
+    padding-right: 1.5rem;
+}
+
+.c-article__body li {
+    margin-bottom: 0.8rem;
+}
+
+/* Highlight Box Component */
+.c-highlight-box {
+    background: var(--color-light);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-right: 4px solid var(--color-accent);
+}
+
+.c-highlight-box__list {
+    list-style: none;
+}
+
+.c-highlight-box__item {
+    position: relative;
+    padding-right: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.c-highlight-box__item:before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0.7rem;
+    width: 8px;
+    height: 8px;
+    background: var(--color-accent);
+    border-radius: 50%;
+}
+
+/* Tags Component */
+.c-tags {
+    margin: 2rem 0;
+}
+
+.c-tags__title {
+    font-size: 1rem;
+    color: var(--color-text);
+    margin-bottom: 0.8rem;
+}
+
+.c-tags__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.c-tags__link {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    background: #f1f5f9;
+    color: var(--color-text);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.c-tags__link:hover {
+    background: var(--color-accent);
+    color: white;
+}
+
+/* Author Component */
+.c-author {
+    display: flex;
+    gap: 1.5rem;
+    margin: 3rem 0;
+    padding: 1.5rem;
+    background: var(--color-light);
+    border-radius: var(--radius-md);
+}
+
+.c-author__image {
+    flex: 0 0 80px;
+}
+
+.c-author__image img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    box-shadow: var(--shadow-sm);
+}
+
+.c-author__info {
+    flex: 1;
+}
+
+.c-author__name {
+    font-size: 1.2rem;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+.c-author__bio {
+    font-size: 0.95rem;
+    color: var(--color-text);
+    line-height: 1.7;
+    margin-bottom: 0.5rem;
+}
+
+.c-author__social {
+    display: flex;
+    gap: 1rem;
+}
+
+.c-author__social a {
+    color: var(--color-secondary);
+    font-size: 1.1rem;
+    transition: var(--transition);
+}
+
+.c-author__social a:hover {
+    color: var(--color-accent);
+}
+
+/* Article Navigation Component */
+.c-article-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.c-article-nav__link {
+    display: block;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    background: var(--color-light);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.c-article-nav__link:hover {
+    background: var(--color-accent);
+    color: white;
+}
+
+.c-article-nav__label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--color-text);
+    margin-bottom: 0.3rem;
+}
+
+.c-article-nav__title {
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.c-article-nav__link:hover .c-article-nav__title {
+    color: white;
+}
+
+/* Sidebar Components */
+.l-sidebar {
+    position: sticky;
+    top: 1rem;
+}
+
+.c-widget {
+    background: white;
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.c-widget__title {
+    font-size: 1.2rem;
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid rgba(245, 158, 11, 0.2);
+}
+
+/* Table of Contents Component */
+.c-toc__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.c-toc__item {
+    margin-bottom: 0.5rem;
+}
+
+.c-toc__link {
+    display: block;
+    padding: 0.5rem 0;
+    color: var(--color-text);
+    text-decoration: none;
+    transition: var(--transition);
+    font-size: 0.95rem;
+}
+
+.c-toc__link:hover {
+    color: var(--color-accent);
+    transform: translateX(-5px);
+}
+
+.c-toc__sublist {
+    list-style: none;
+    padding-right: 1rem;
+    margin: 0.5rem 0;
+}
+
+/* Documents Component */
+.c-documents__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.c-documents__item {
+    margin-bottom: 0.8rem;
+}
+
+.c-documents__link {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem;
+    background: var(--color-light);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: var(--color-text);
+    transition: var(--transition);
+}
+
+.c-documents__link:hover {
+    background: var(--color-accent);
+    color: white;
+}
+
+.c-documents__icon {
+    margin-left: 1rem;
+    font-size: 1.2rem;
+}
+
+.c-documents__text {
+    flex: 1;
+    font-weight: 500;
+}
+
+.c-documents__meta {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+/* Related Articles Component */
+.c-related-articles {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.c-related-article {
+    transition: var(--transition);
+}
+
+.c-related-article:hover {
+    transform: translateY(-3px);
+}
+
+.c-related-article__link {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+.c-related-article__image {
+    height: 150px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    margin-bottom: 1rem;
+}
+
+.c-related-article__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.c-related-article:hover .c-related-article__image img {
+    transform: scale(1.05);
+}
+
+.c-related-article__title {
+    font-size: 1.1rem;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+    transition: var(--transition);
+}
+
+.c-related-article:hover .c-related-article__title {
+    color: var(--color-accent);
+}
+
+.c-related-article__date {
+    font-size: 0.85rem;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+/* Newsletter Component */
+.c-newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.c-input-group {
+    position: relative;
+}
+
+.c-input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1rem;
+}
+
+.c-textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+    min-height: 120px;
+}
+
+.c-button {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: var(--radius-md);
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.c-button--primary {
+    background: var(--color-accent);
+    color: white;
+}
+
+.c-button--primary:hover {
+    background: var(--color-primary);
+}
+
+.c-newsletter-form__disclaimer {
+    font-size: 0.8rem;
+    color: var(--color-text);
+    opacity: 0.7;
+    margin-top: 0.5rem;
+}
+
+/* Comments Component */
+.c-comments {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.c-comments__title {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.c-comment {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.c-comment:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.c-comment__header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.c-comment__avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.c-comment__name {
+    font-size: 1.1rem;
+    color: var(--color-primary);
+    margin-bottom: 0.2rem;
+}
+
+.c-comment__date {
+    font-size: 0.85rem;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+.c-comment__content {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.c-comment__footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.c-comment__reply {
+    background: none;
+    border: none;
+    color: var(--color-accent);
+    font-family: 'Tajawal', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 0.3rem 0.5rem;
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+
+.c-comment__reply:hover {
+    background: rgba(245, 158, 11, 0.1);
+}
+
+/* Footer Component */
+.c-footer {
+    background: var(--color-primary);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+/* Breadcrumb Component */
+.c-breadcrumb {
+    margin-bottom: 1.5rem;
+}
+
+.c-breadcrumb__list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.c-breadcrumb__item {
+    display: flex;
+    align-items: center;
+    margin-left: 0.5rem;
+}
+
+.c-breadcrumb__item:after {
+    content: "/";
+    margin-right: 0.5rem;
+    opacity: 0.6;
+}
+
+.c-breadcrumb__item:last-child:after {
+    content: none;
+}
+
+.c-breadcrumb__item a {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.c-breadcrumb__item[aria-current="page"] {
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .c-header__title {
+        font-size: 2rem;
+    }
+    
+    .c-article__title {
+        font-size: 1.8rem;
+    }
+    
+    .c-article__image {
+        height: 250px;
+    }
+    
+    .c-nav__list {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    
+    .c-article-nav {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+    
+    <!-- Non-critical CSS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="../css/main.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../images/favicon.ico" sizes="any">
+    <link rel="icon" href="../images/img_bg_2.jpg" type="image/svg+xml">
+    
+    <!-- Social meta -->
+    <meta property="og:title" content="التعديلات الدستورية وأثرها على القضايا الجنائية">
+    <meta property="og:description" content="تحليل شامل لأحدث التعديلات الدستورية وتأثيرها على النظام القضائي">
+    <meta property="og:image" content="https://example.com/images/constitutional-amendments.jpg">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="c-header" style="grid-area: header;">
+            <div class="c-header__content">
+                <h1 class="c-header__title">رؤى قانونية متخصصة</h1>
+                <p class="c-header__subtitle">أحدث المقالات والتحليلات من فريق الخبراء القانونيين لدينا</p>
+            </div>
+            <div class="c-header__pattern" aria-hidden="true"></div>
+        </header>
+        
+        <!-- Navigation -->
+        <nav class="c-nav" style="grid-area: nav;">
+            <ul class="c-nav__list">
+                <li class="c-nav__item"><a href="../index.html" class="c-nav__link">الرئيسية</a></li>
+                <li class="c-nav__item"><a href="../categories/criminal.html" class="c-nav__link">قضايا جنائية</a></li>
+                <li class="c-nav__item"><a href="../categories/economic.html" class="c-nav__link">قضايا اقتصادية</a></li>
+                <li class="c-nav__item"><a href="../categories/public-funds.html" class="c-nav__link">أموال عامة</a></li>
+                <li class="c-nav__item"><a href="../categories/constitutional.html" class="c-nav__link">دستورية</a></li>
+                <li class="c-nav__item"><a href="../categories/family.html" class="c-nav__link">قضايا أسرة</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Main Content -->
+        <main class="l-main" style="grid-area: main;">
+            <div class="l-article">
+                <!-- Article Content -->
+                <article class="c-article">
+                    <!-- Breadcrumb -->
+                    <nav class="c-breadcrumb" aria-label="مسار التنقل">
+                        <ol class="c-breadcrumb__list">
+                            <li class="c-breadcrumb__item"><a href="../index.html">الرئيسية</a></li>
+                            <li class="c-breadcrumb__item"><a href="../categories/constitutional.html">القضايا الدستورية</a></li>
+                            <li class="c-breadcrumb__item" aria-current="page">التعديلات الدستورية</li>
+                        </ol>
+                    </nav>
+                    
+                    <!-- Article Header -->
+                    <header class="c-article__header">
+                        <div class="c-article__meta">
+                            <time class="c-article__date" datetime="2023-06-20"><i class="fas fa-calendar-alt"></i> 20 يونيو 2023</time>
+                            <span class="c-article__tag">تشريعات جديدة</span>
+                        </div>
+                        <h1 class="c-article__title">التعديلات الدستورية وأثرها على القضايا الجنائية</h1>
+                        <div class="c-article__image">
+                            <img src="../images/img_bg_2.jpg" 
+                                 alt="التعديلات الدستورية" 
+                                 loading="lazy"
+                                 width="1200"
+                                 height="630">
+                        </div>
+                    </header>
+                    
+                    <!-- Article Body -->
+                    <div class="c-article__body">
+                        <p class="c-article__intro">في ظل التطورات التشريعية الأخيرة، شهدت الساحة القانونية مجموعة من التعديلات الدستورية التي أقرتها الجمعية العامة، والتي من المتوقع أن يكون لها تأثير بالغ على سير القضايا الجنائية وضمانات المحاكمة العادلة.</p>
+                        
+                        <h2>أبرز التعديلات الدستورية</h2>
+                        <p>تضمنت التعديلات الدستورية الأخيرة عدة نقاط جوهرية، أهمها:</p>
+                        
+                        <div class="c-highlight-box">
+                            <ul class="c-highlight-box__list">
+                                <li class="c-highlight-box__item">تعديل المادة (45) المتعلقة بضمانات المحاكمة العادلة</li>
+                                <li class="c-highlight-box__item">إضافة فقرة جديدة إلى المادة (67) بشأن حق الدفاع</li>
+                                <li class="c-highlight-box__item">تعديل المادة (89) الخاصة بصلاحيات النيابة العامة</li>
+                                <li class="c-highlight-box__item">إضافة مادة جديدة (102 مكرر) تنظم استخدام الأدلة التقنية</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- More article content... -->
+                        
+                        <!-- Article Footer -->
+                        <footer class="c-article__footer">
+                            <!-- Tags -->
+                            <div class="c-tags">
+                                <h3 class="c-tags__title">وسوم المقال:</h3>
+                                <ul class="c-tags__list">
+                                    <li class="c-tags__item"><a href="#" class="c-tags__link">التعديلات الدستورية</a></li>
+                                    <li class="c-tags__item"><a href="#" class="c-tags__link">القضايا الجنائية</a></li>
+                                    <li class="c-tags__item"><a href="#" class="c-tags__link">المحاكمة العادلة</a></li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Author Bio -->
+                            <div class="c-author">
+                                <div class="c-author__image">
+                                    <img src="../images/img_bg_2.jpg" 
+                                         alt="د. أحمد محمد" 
+                                         width="100"
+                                         height="100"
+                                         loading="lazy">
+                                </div>
+                                <div class="c-author__info">
+                                    <h4 class="c-author__name">د. أحمد محمد</h4>
+                                    <p class="c-author__bio">محامي متخصص في القضايا الدستورية، حاصل على الدكتوراه في القانون الدستوري من جامعة القاهرة، له العديد من الأبحاث والدراسات في مجال التشريعات الدستورية.</p>
+                                    <div class="c-author__social">
+                                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" aria-label="لينكد إن"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" aria-label="الموقع الشخصي"><i class="fas fa-globe"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Article Navigation -->
+                            <div class="c-article-nav">
+                                <a href="#" class="c-article-nav__link c-article-nav__link--prev">
+                                    <span class="c-article-nav__label">المقال السابق</span>
+                                    <span class="c-article-nav__title">مراجعة دستورية لأحكام القضاء الجنائي</span>
+                                </a>
+                                <a href="#" class="c-article-nav__link c-article-nav__link--next">
+                                    <span class="c-article-nav__label">المقال التالي</span>
+                                    <span class="c-article-nav__title">تطورات قانون الأدلة في النظام القضائي الجديد</span>
+                                </a>
+                            </div>
+                        </footer>
+                    </div>
+                </article>
+                
+                <!-- Sidebar -->
+                <aside class="l-sidebar">
+                    <!-- Table of Contents -->
+                    <div class="c-widget c-widget--toc">
+                        <h3 class="c-widget__title">محتويات المقال</h3>
+                        <nav class="c-toc">
+                            <ol class="c-toc__list">
+                                <li class="c-toc__item"><a href="#section1" class="c-toc__link">أبرز التعديلات الدستورية</a></li>
+                                <li class="c-toc__item"><a href="#section2" class="c-toc__link">تأثير التعديلات على القضايا الجنائية</a>
+                                    <ol class="c-toc__sublist">
+                                        <li class="c-toc__item"><a href="#section2-1" class="c-toc__link">ضمانات المحاكمة العادلة</a></li>
+                                        <li class="c-toc__item"><a href="#section2-2" class="c-toc__link">الأدلة الإلكترونية</a></li>
+                                    </ol>
+                                </li>
+                                <li class="c-toc__item"><a href="#section3" class="c-toc__link">الآثار المتوقعة</a></li>
+                            </ol>
+                        </nav>
+                    </div>
+                    
+                    <!-- Related Documents -->
+                    <div class="c-widget c-widget--documents">
+                        <h3 class="c-widget__title">وثائق ذات صلة</h3>
+                        <ul class="c-documents__list">
+                            <li class="c-documents__item">
+                                <a href="#" class="c-documents__link">
+                                    <i class="fas fa-file-pdf c-documents__icon"></i>
+                                    <span class="c-documents__text">نص التعديلات الدستورية كاملة</span>
+                                    <span class="c-documents__meta">PDF • 2.4MB</span>
+                                </a>
+                            </li>
+                            <li class="c-documents__item">
+                                <a href="#" class="c-documents__link">
+                                    <i class="fas fa-file-alt c-documents__icon"></i>
+                                    <span class="c-documents__text">تقرير اللجنة الدستورية</span>
+                                    <span class="c-documents__meta">DOCX • 1.1MB</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Related Articles -->
+                    <div class="c-widget c-widget--related">
+                        <h3 class="c-widget__title">مقالات ذات صلة</h3>
+                        <div class="c-related-articles">
+                            <article class="c-related-article">
+                                <a href="#" class="c-related-article__link">
+                                    <div class="c-related-article__image">
+                                        <img src="../images/img_bg_2.jpg" 
+                                             alt="مقال ذات صلة" 
+                                             loading="lazy"
+                                             width="300"
+                                             height="200">
+                                    </div>
+                                    <h4 class="c-related-article__title">مراجعة دستورية لأحكام القضاء الجنائي</h4>
+                                    <time class="c-related-article__date">15 مايو 2023</time>
+                                </a>
+                            </article>
+                            
+                            <article class="c-related-article">
+                                <a href="#" class="c-related-article__link">
+                                    <div class="c-related-article__image">
+                                        <img src="../images/img_bg_2.jpg" 
+                                             alt="مقال ذات صلة" 
+                                             loading="lazy"
+                                             width="300"
+                                             height="200">
+                                    </div>
+                                    <h4 class="c-related-article__title">تطورات قانون الأدلة في النظام القضائي الجديد</h4>
+                                    <time class="c-related-article__date">3 أبريل 2023</time>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+                    
+                    <!-- Newsletter -->
+                    <div class="c-widget c-widget--newsletter">
+                        <h3 class="c-widget__title">النشرة البريدية</h3>
+                        <p class="c-widget__text">اشترك ليصلك جديد مقالاتنا القانونية</p>
+                        <form class="c-newsletter-form">
+                            <div class="c-input-group">
+                                <input type="email" class="c-input" placeholder="بريدك الإلكتروني" required>
+                                <button type="submit" class="c-button c-button--primary">اشترك</button>
+                            </div>
+                            <p class="c-newsletter-form__disclaimer">نحن نحترم خصوصيتك. لن نشارك بريدك مع أي طرف ثالث.</p>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+            
+            <!-- Comments Section -->
+            <section class="c-comments">
+                <h2 class="c-comments__title">التعليقات (3)</h2>
+                
+                <div class="c-comments__list">
+                    <!-- Comment 1 -->
+                    <article class="c-comment">
+                        <header class="c-comment__header">
+                            <img src="../images/img_bg_2.jpg" 
+                                 alt="سارة أحمد" 
+                                 class="c-comment__avatar"
+                                 width="48"
+                                 height="48"
+                                 loading="lazy">
+                            <div class="c-comment__author">
+                                <h3 class="c-comment__name">سارة أحمد</h3>
+                                <time class="c-comment__date" datetime="2023-06-22">22 يونيو 2023</time>
+                            </div>
+                        </header>
+                        <div class="c-comment__content">
+                            <p>هذه التعديلات كانت ضرورية لحماية حقوق المتهمين في مرحلة التحقيق. شكراً للقائمين على هذه المدونة المتميزة.</p>
+                        </div>
+                        <footer class="c-comment__footer">
+                            <button class="c-comment__reply">رد</button>
+                        </footer>
+                    </article>
+                    
+                    <!-- More comments... -->
+                </div>
+                
+                <!-- Comment Form -->
+                <form class="c-comment-form">
+                    <h3 class="c-comment-form__title">أضف تعليقاً</h3>
+                    <div class="c-comment-form__fields">
+                        <div class="c-input-group">
+                            <input type="text" class="c-input" placeholder="اسمك" required>
+                        </div>
+                        <div class="c-input-group">
+                            <input type="email" class="c-input" placeholder="بريدك الإلكتروني" required>
+                        </div>
+                        <div class="c-input-group">
+                            <textarea class="c-textarea" placeholder="تعليقك" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="c-button c-button--primary">نشر التعليق</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        
+        <!-- Footer -->
+        <footer class

@@ -1,0 +1,163 @@
+/* css/utilities/spacing.css */
+/* Spacing Utilities */
+.m-0 {
+    margin: 0 !important;
+  }
+  
+  .mt-0 {
+    margin-top: 0 !important;
+  }
+  
+  .mb-0 {
+    margin-bottom: 0 !important;
+  }
+  
+  .ml-0 {
+    margin-left: 0 !important;
+  }
+  
+  .mr-0 {
+    margin-right: 0 !important;
+  }
+  
+  .m-1 {
+    margin: var(--spacing-unit) !important;
+  }
+  
+  .mt-1 {
+    margin-top: var(--spacing-unit) !important;
+  }
+  
+  .mb-1 {
+    margin-bottom: var(--spacing-unit) !important;
+  }
+  
+  .ml-1 {
+    margin-left: var(--spacing-unit) !important;
+  }
+  
+  .mr-1 {
+    margin-right: var(--spacing-unit) !important;
+  }
+  
+  .m-2 {
+    margin: var(--spacing-md) !important;
+  }
+  
+  .mt-2 {
+    margin-top: var(--spacing-md) !important;
+  }
+  
+  .mb-2 {
+    margin-bottom: var(--spacing-md) !important;
+  }
+  
+  .ml-2 {
+    margin-left: var(--spacing-md) !important;
+  }
+  
+  .mr-2 {
+    margin-right: var(--spacing-md) !important;
+  }
+  
+  .m-3 {
+    margin: var(--spacing-lg) !important;
+  }
+  
+  .mt-3 {
+    margin-top: var(--spacing-lg) !important;
+  }
+  
+  .mb-3 {
+    margin-bottom: var(--spacing-lg) !important;
+  }
+  
+  .ml-3 {
+    margin-left: var(--spacing-lg) !important;
+  }
+  
+  .mr-3 {
+    margin-right: var(--spacing-lg) !important;
+  }
+  
+  /* Padding Utilities */
+  .p-0 {
+    padding: 0 !important;
+  }
+  
+  .pt-0 {
+    padding-top: 0 !important;
+  }
+  
+  .pb-0 {
+    padding-bottom: 0 !important;
+  }
+  
+  .pl-0 {
+    padding-left: 0 !important;
+  }
+  
+  .pr-0 {
+    padding-right: 0 !important;
+  }
+  
+  .p-1 {
+    padding: var(--spacing-unit) !important;
+  }
+  
+  .pt-1 {
+    padding-top: var(--spacing-unit) !important;
+  }
+  
+  .pb-1 {
+    padding-bottom: var(--spacing-unit) !important;
+  }
+  
+  .pl-1 {
+    padding-left: var(--spacing-unit) !important;
+  }
+  
+  .pr-1 {
+    padding-right: var(--spacing-unit) !important;
+  }
+  
+  .p-2 {
+    padding: var(--spacing-md) !important;
+  }
+  
+  .pt-2 {
+    padding-top: var(--spacing-md) !important;
+  }
+  
+  .pb-2 {
+    padding-bottom: var(--spacing-md) !important;
+  }
+  
+  .pl-2 {
+    padding-left: var(--spacing-md) !important;
+  }
+  
+  .pr-2 {
+    padding-right: var(--spacing-md) !important;
+  }
+  
+  .p-3 {
+    padding: var(--spacing-lg) !important;
+  }
+  
+  .pt-3 {
+    padding-top: var(--spacing-lg) !important;
+  }
+  
+  .pb-3 {
+    padding-bottom: var(--spacing-lg) !important;
+  }
+  
+  .pl-3 {
+    padding-left: var(--spacing-lg) !important;
+  }
+  
+  .pr-3 {
+    padding-right: var(--spacing-lg) !important;
+  }
+  

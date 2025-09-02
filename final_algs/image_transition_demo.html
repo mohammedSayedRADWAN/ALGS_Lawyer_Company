@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Transition Demo</title>
+    <style>
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+        .image-container img {
+            position: absolute;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 2s ease-in-out, opacity 2s ease-in-out;
+        }
+        /* الصورة الأمامية */
+        .image-container .foreground {
+            width: 100%; /* تأخذ الصورة الأمامية كامل العرض */
+            z-index: 2; /* الصورة الأمامية فوق */
+            opacity: 1; /* الصورة الأمامية تظهر أولًا */
+        }
+        /* الصورة الخلفية */
+        .image-container .background {
+            width: 100%; /* تأخذ الصورة الخلفية كامل العرض */
+            z-index: 1; /* الصورة الخلفية تحت */
+            opacity: 0; /* تبدأ الشفافية 0 */
+            transform: translateX(-100%); /* البداية من اليسار من وراء الصورة الأمامية */
+        }
+        /* عند إضافة class "loaded" الصورة الخلفية تظهر تدريجيًا */
+        .image-container.loaded .background {
+            opacity: 1;
+            transform: translateX(0); /* الصورة الخلفية تتحرك تدريجيًا وتظهر بجانب الصورة الأمامية */
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="./images/0000.jpg" alt="Foreground Image" class="foreground">
+        <img src="./images/4.jpg" alt="Background Image" class="background">
+    </div>
+
+    <script>
+        window.addEventListener('load', () => {
+            document.querySelector('.image-container').classList.add('loaded');
+        });
+    </script>
+</body>
+</html>

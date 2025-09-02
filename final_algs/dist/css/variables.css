@@ -1,0 +1,31 @@
+/* css/variables.css */
+:root {
+    /* Colors */
+    --primary: #aa9166;
+    --primary-dark: #c2a030;
+    --secondary: #1a2b6d;
+    --dark: #121518;
+    --light: #f9f9f9;
+    --gray: #666666;
+    --white: #ffffff;
+    
+    /* Typography */
+    --font-main: 'Roboto', sans-serif;
+    --font-arabic: 'Tajawal', sans-serif;
+    --font-heading: 'EB Garamond', serif;
+    
+    /* Spacing */
+    --spacing-unit: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 3rem;
+    
+    /* Shadows */
+    --shadow-sm: 0 5px 15px rgba(0,0,0,0.1);
+    --shadow-md: 0 10px 30px rgba(0,0,0,0.15);
+    --shadow-lg: 0 15px 40px rgba(0,0,0,0.2);
+    
+    /* Borders */
+    --border-radius: 16px;
+    --border-radius-sm: 8px;
+  }
+  
